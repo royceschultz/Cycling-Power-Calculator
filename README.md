@@ -1,3 +1,4 @@
+[![Try it live](https://repospin.dev/badge.svg)](https://repospin.dev/r/royceschultz/cycling-power-calculator)
 # Cycling Power Calculator
 
 ![Cycling Power Calculator Dashboard](assets/gradio_dashboard.jpg)
